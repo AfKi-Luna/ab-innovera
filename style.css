@@ -153,3 +153,11 @@ main,
     object-position: center;
   }
 }
+
+/* Slightly reduce empty space around mobile intro scenes */
+@media (max-width: 760px) {
+  .intro-video {
+    transform: scale(1.10);
+    transform-origin: center center;
+  }
+}
