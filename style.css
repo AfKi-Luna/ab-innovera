@@ -87,3 +87,31 @@ main,
     width: calc(100% - 30px);
   }
 }
+/* Desktop intro: show complete animation frames */
+@media (min-width: 761px) {
+  .intro {
+    display: grid;
+    place-items: center;
+    padding: 0;
+    background: #070a20;
+  }
+
+  .intro-video {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    object-position: center;
+  }
+
+  .intro-caption {
+    bottom: clamp(18px, 3vh, 36px);
+    max-width: calc(100% - 48px);
+  }
+
+  .skip-intro {
+    top: clamp(12px, 2.5vh, 28px);
+    right: clamp(16px, 2.5vw, 36px);
+  }
+}
