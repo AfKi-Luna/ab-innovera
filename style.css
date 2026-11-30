@@ -115,23 +115,29 @@ main,
     right: clamp(16px, 2.5vw, 36px);
   }
 }
-/* Final desktop video sizing fix */
+/* Desktop intro — preserve original video aspect ratio */
 @media (min-width: 761px) {
   .intro {
-    width: 100%;
+    position: fixed;
+    inset: 0;
+    width: 100vw;
     height: 100vh;
     height: 100dvh;
-    overflow: hidden;
     display: grid;
     place-items: center;
+    overflow: hidden;
+    padding: 0;
+    background: #070a20;
   }
 
   .intro-video {
     display: block;
-    width: 100%;
-    height: 100%;
-    max-width: 100%;
-    max-height: 100%;
+    position: relative;
+    width: auto;
+    height: auto;
+    max-width: 100vw;
+    max-height: 100vh;
+    max-height: 100dvh;
     object-fit: contain;
     object-position: center;
   }
