@@ -1,0 +1,12 @@
+AB INNOVERA — QUICK UPLOAD
+
+1) Extract the ZIP.
+2) Open your GitHub repository.
+3) Choose Add file > Upload files.
+4) Upload index.html, style.css, script.js, README.md and the complete assets folder.
+5) Commit changes to the GitHub Pages branch.
+6) Do not upload only the ZIP itself; GitHub Pages needs the extracted files.
+
+IMPORTANT: Keep all asset folder names and paths unchanged.
+
+To activate WhatsApp, add your real number in script.js at WHATSAPP_NUMBER.
