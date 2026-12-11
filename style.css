@@ -319,11 +319,11 @@ main,
 
 .competition-rules-image {
   display: block;
-  width: 62.5%;
-  max-width: 62.5%;
+  width: 75%;
+  max-width: 75%;
   min-width: 0;
   height: auto;
-  max-height: 213px;
+  max-height: 255px;
   object-fit: contain;
   object-position: center;
   border-radius: 14px;
