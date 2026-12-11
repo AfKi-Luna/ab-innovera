@@ -305,3 +305,36 @@ main,
     min-height: 210px;
   }
 }
+/* Phoenix Arena — rules image sizing */
+.competition-panel {
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: 20px;
+  overflow: hidden;
+}
+
+.competition-copy {
+  min-width: 0;
+}
+
+.competition-rules-image {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  height: auto;
+  max-height: 340px;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 14px;
+}
+
+@media (max-width: 420px) {
+  .competition-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .competition-rules-image {
+    max-height: 260px;
+  }
+}
