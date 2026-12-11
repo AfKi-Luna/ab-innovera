@@ -319,14 +319,15 @@ main,
 
 .competition-rules-image {
   display: block;
-  width: 100%;
-  max-width: 100%;
+  width: 50%;
+  max-width: 50%;
   min-width: 0;
   height: auto;
-  max-height: 340px;
+  max-height: 170px;
   object-fit: contain;
   object-position: center;
   border-radius: 14px;
+  justify-self: center;
 }
 
 @media (max-width: 420px) {
