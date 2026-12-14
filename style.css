@@ -421,3 +421,9 @@ main,
   grid-column: 1 / -1;
   width: 100%;
 }
+/* Slightly increase English course card width */
+.english-course-card {
+  grid-column: auto;
+  width: calc(100% + 16px);
+  margin-left: -8px;
+}
