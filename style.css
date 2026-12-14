@@ -407,8 +407,8 @@ main,
 .english-course-image {
   display: block;
   align-self: stretch;
-  width: 100%;
-  max-width: 100%;
+  width: 120%;
+  max-width: 120%;
   height: 175px;
   flex: 0 0 175px;
   object-fit: contain;
@@ -419,11 +419,11 @@ main,
 /* Make English Communication card horizontally wider */
 .english-course-card {
   grid-column: 1 / -1;
-  width: 100%;
+  width: 120%;
 }
 /* Slightly increase English course card width */
 .english-course-card {
   grid-column: auto;
-  width: calc(100% + 16px);
+  width: calc(114% + 16px);
   margin-left: -8px;
 }
