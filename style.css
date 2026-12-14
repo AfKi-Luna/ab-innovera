@@ -416,3 +416,8 @@ main,
   margin: 0 0 12px;
   border-radius: 12px;
 }
+/* Make English Communication card horizontally wider */
+.english-course-card {
+  grid-column: 1 / -1;
+  width: 100%;
+}
