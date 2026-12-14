@@ -350,7 +350,7 @@ main,
 
 .english-course-image {
   display: block;
-  width: 150%;
+  width: 120%;
   height: 100px;
   aspect-ratio: auto;
   object-fit: contain;
@@ -378,7 +378,7 @@ main,
 }
 
 .english-course-image {
-  width: 150%;
+  width: 120%;
   height: 100px;
   object-fit: cover;
   object-position: center;
@@ -416,6 +416,6 @@ main,
 /* Slightly increase English course card width */
 .english-course-card {
   grid-column: auto;
-  width: calc(100% + 26px);
+  width: calc(100% + 16px);
   margin-left: -8px;
 }
