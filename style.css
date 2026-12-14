@@ -367,3 +367,7 @@ main,
 .english-course-card p {
   margin-bottom: 14px;
 }
+/* Prevent course cards from stretching */
+.course-card {
+  align-self: start;
+}
