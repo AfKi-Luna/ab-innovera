@@ -430,3 +430,14 @@ main,
     min-width: 0;
   }
 }
+/* Keep all Academy category tags on the same row */
+#academy .course-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+#academy .course-card .course-tag {
+  margin-top: auto;
+  align-self: flex-start;
+}
