@@ -419,3 +419,14 @@ main,
 .visual-course-card p {
   margin-bottom: 14px;
 }
+/* Academy course cards — equal row alignment */
+@media (min-width: 421px) {
+  #academy .course-grid {
+    align-items: stretch;
+  }
+
+  #academy .course-card {
+    height: 100%;
+    min-width: 0;
+  }
+}
