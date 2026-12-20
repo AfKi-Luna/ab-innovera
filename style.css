@@ -658,3 +658,25 @@ main,
   width: 14%;
   height: 12%;
 }
+/* Remove mobile browser tap highlight */
+
+.artwork-hotspot {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+}
+
+.artwork-hotspot:focus:not(:focus-visible) {
+  outline: none;
+  box-shadow: none;
+}
+
+.artwork-hotspot:active {
+  background: transparent;
+}
+
+/* Keep keyboard accessibility */
+
+.artwork-hotspot:focus-visible {
+  outline: 2px solid #e9c879;
+  outline-offset: 3px;
+}
