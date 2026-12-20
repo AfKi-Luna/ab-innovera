@@ -363,99 +363,105 @@
 
   <!-- LECTURE CALENDAR -->
 
-  <div class="lecture-calendar">
+<!-- INTERACTIVE LEARNING CALENDAR -->
 
-    <div class="calendar-heading">
-      <span class="eyebrow">PLAN YOUR LEARNING</span>
-      <h3>Lecture Calendar</h3>
-      <p>English Communication Skills Program</p>
-      <p><strong>Lecture timing:</strong> 8:00 PM – 9:00 PM PKT</p>
+<div class="learning-calendar" id="learningCalendar">
+
+  <div class="calendar-topbar">
+    <div>
+      <span class="eyebrow">YOUR LEARNING SCHEDULE</span>
+      <h3>Learning Calendar</h3>
+      <p>Plan your lectures, practice and assessments.</p>
+    </div>
+    <span class="calendar-brand-mark">AB InnoVera</span>
+  </div>
+
+  <div class="calendar-toolbar">
+
+    <div class="calendar-month-controls">
+      <button type="button" id="calendarPrev"
+              aria-label="Previous month">‹</button>
+      <h4 id="calendarMonthLabel">January 2027</h4>
+      <button type="button" id="calendarNext"
+              aria-label="Next month">›</button>
     </div>
 
-    <div class="calendar-list">
-
-      <div class="calendar-row">
-        <span>03 Jan 2027 · Sunday</span>
-        <strong>Lecture 01</strong>
-      </div>
-
-      <div class="calendar-row">
-        <span>05 Jan 2027 · Tuesday</span>
-        <strong>Lecture 02</strong>
-      </div>
-
-      <div class="calendar-row">
-        <span>07 Jan 2027 · Thursday</span>
-        <strong>Lecture 03</strong>
-      </div>
-
-      <div class="calendar-row">
-        <span>09 Jan 2027 · Saturday</span>
-        <strong>Lecture 04</strong>
-      </div>
-
-      <div class="calendar-row">
-        <span>11 Jan 2027 · Monday</span>
-        <strong>Lecture 05</strong>
-      </div>
-
-      <div class="calendar-row">
-        <span>13 Jan 2027 · Wednesday</span>
-        <strong>Lecture 06</strong>
-      </div>
-
-      <div class="calendar-row">
-        <span>15 Jan 2027 · Friday</span>
-        <strong>Lecture 07</strong>
-      </div>
-
-      <div class="calendar-row">
-        <span>17 Jan 2027 · Sunday</span>
-        <strong>Lecture 08</strong>
-      </div>
-
-      <div class="calendar-row">
-        <span>19 Jan 2027 · Tuesday</span>
-        <strong>Lecture 09</strong>
-      </div>
-
-      <div class="calendar-row">
-        <span>21 Jan 2027 · Thursday</span>
-        <strong>Lecture 10</strong>
-      </div>
-
-      <div class="calendar-row">
-        <span>23 Jan 2027 · Saturday</span>
-        <strong>Lecture 11</strong>
-      </div>
-
-      <div class="calendar-row">
-        <span>25 Jan 2027 · Monday</span>
-        <strong>Lecture 12</strong>
-      </div>
-
-      <div class="calendar-row">
-        <span>27 Jan 2027 · Wednesday</span>
-        <strong>Lecture 13</strong>
-      </div>
-
-      <div class="calendar-row">
-        <span>29 Jan 2027 · Friday</span>
-        <strong>Lecture 14</strong>
-      </div>
-
-      <div class="calendar-row">
-        <span>31 Jan 2027 · Sunday</span>
-        <strong>Lecture 15</strong>
-      </div>
-
+    <div class="calendar-view-controls">
+      <button type="button" class="calendar-view active"
+              data-calendar-view="month">Month</button>
+      <button type="button" class="calendar-view"
+              data-calendar-view="week">Week</button>
     </div>
-
-    <p class="calendar-note">
-      Practice and assignment activities are scheduled on alternate days.
-    </p>
 
   </div>
+
+  <div class="calendar-filters">
+    <label for="calendarCourse">Course</label>
+    <select id="calendarCourse">
+      <option value="all">All Courses</option>
+      <option value="english">English Communication Skills</option>
+    </select>
+  </div>
+
+  <div class="calendar-layout">
+
+    <aside class="calendar-sidebar">
+
+      <div class="calendar-mini-heading">
+        <strong id="calendarMiniMonth">January 2027</strong>
+      </div>
+
+      <div class="calendar-mini-grid"
+           id="calendarMiniGrid"></div>
+
+      <div class="calendar-legend">
+        <span><i class="legend-dot lecture-dot"></i> Lecture</span>
+        <span><i class="legend-dot practice-dot"></i> Practice</span>
+        <span><i class="legend-dot assessment-dot"></i> Assessment</span>
+      </div>
+
+      <div class="calendar-character-note">
+        <strong>Afki's Learning Tip</strong>
+        <p>Stay consistent. Every practice day brings you closer to your goal.</p>
+      </div>
+
+    </aside>
+
+    <div class="calendar-main">
+
+      <div class="calendar-week-heading" id="calendarWeekHeading">
+        <span>Monday</span>
+        <span>Tuesday</span>
+        <span>Wednesday</span>
+        <span>Thursday</span>
+        <span>Friday</span>
+        <span>Saturday</span>
+        <span>Sunday</span>
+      </div>
+
+      <div class="calendar-month-grid"
+           id="calendarMonthGrid"></div>
+
+      <div class="calendar-week-grid"
+           id="calendarWeekGrid" hidden></div>
+
+    </div>
+
+  </div>
+
+  <div class="calendar-event-details"
+       id="calendarEventDetails"
+       aria-live="polite">
+
+    <div>
+      <span class="eyebrow">SELECT AN EVENT</span>
+      <h4>Lecture and Activity Details</h4>
+      <p>Select a calendar event to view its schedule and details.</p>
+    </div>
+
+  </div>
+
+</div>
 
 </section>
 
