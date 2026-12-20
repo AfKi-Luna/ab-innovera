@@ -540,3 +540,121 @@ main,
   height: auto;
   object-fit: contain;
 }
+/* =========================================
+   AB InnoVera — Interactive Library Areas
+========================================= */
+
+/* Top navigation hotspots */
+
+.top-home-hotspot {
+  left: 22%;
+  top: 0%;
+  width: 9%;
+  height: 6.5%;
+}
+
+.top-academy-hotspot {
+  left: 31%;
+  top: 0%;
+  width: 11%;
+  height: 6.5%;
+}
+
+.top-vault-hotspot {
+  left: 42%;
+  top: 0%;
+  width: 11%;
+  height: 6.5%;
+}
+
+.top-arena-hotspot {
+  left: 53%;
+  top: 0%;
+  width: 11%;
+  height: 6.5%;
+}
+
+.top-writes-hotspot {
+  left: 64%;
+  top: 0%;
+  width: 10%;
+  height: 6.5%;
+}
+
+.learning-hotspot {
+  left: 74%;
+  top: 0%;
+  width: 10%;
+  height: 6.5%;
+}
+
+.about-hotspot {
+  left: 84%;
+  top: 0%;
+  width: 6.5%;
+  height: 6.5%;
+}
+
+.contact-hotspot {
+  left: 90.5%;
+  top: 0%;
+  width: 7%;
+  height: 6.5%;
+}
+
+/* Four grand portal hotspots */
+
+.portal-hotspot {
+  top: 19%;
+  height: 30%;
+}
+
+.academy-hotspot {
+  left: 8%;
+  width: 25%;
+}
+
+.vault-hotspot {
+  left: 32%;
+  width: 21%;
+}
+
+.arena-hotspot {
+  left: 53%;
+  width: 22%;
+}
+
+.writes-hotspot {
+  left: 75%;
+  width: 23%;
+}
+
+/* Bottom quick-access links */
+
+.bottom-academy-hotspot {
+  left: 26%;
+  top: 73%;
+  width: 13%;
+  height: 12%;
+}
+
+.bottom-vault-hotspot {
+  left: 39%;
+  top: 73%;
+  width: 14%;
+  height: 12%;
+}
+
+.bottom-arena-hotspot {
+  left: 53%;
+  top: 73%;
+  width: 14%;
+  height: 12%;
+}
+
+.bottom-writes-hotspot {
+  left: 67%;
+  top: 73%;
+  width: 14%;
+  height: 12%;
+}
