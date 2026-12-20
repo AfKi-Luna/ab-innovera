@@ -680,3 +680,365 @@ main,
   outline: 2px solid #e9c879;
   outline-offset: 3px;
 }
+/* =========================================
+   AB InnoVera — Interactive Learning Calendar
+========================================= */
+
+.learning-calendar {
+  width: 100%;
+  margin-top: 30px;
+  padding: clamp(16px, 3vw, 30px);
+  border: 1px solid rgba(190, 151, 218, .28);
+  border-radius: 22px;
+  background: linear-gradient(145deg,
+    rgba(39, 20, 60, .96),
+    rgba(15, 30, 57, .97) 65%,
+    rgba(10, 55, 65, .85));
+  box-shadow: 0 15px 40px rgba(0, 0, 0, .2);
+}
+
+.calendar-topbar,
+.calendar-toolbar,
+.calendar-month-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.calendar-topbar {
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.calendar-topbar h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  margin: 8px 0;
+}
+
+.calendar-topbar p,
+.calendar-event-details p {
+  color: var(--muted);
+  font-size: .88rem;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+.calendar-brand-mark {
+  color: #e9c5ed;
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+}
+
+.calendar-toolbar {
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  flex-wrap: wrap;
+}
+
+.calendar-month-controls h4 {
+  min-width: 125px;
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.calendar-month-controls button,
+.calendar-view {
+  border: 1px solid var(--line);
+  background: #ffffff0b;
+  color: var(--white);
+  border-radius: 9px;
+  padding: 8px 13px;
+  cursor: pointer;
+}
+
+.calendar-month-controls button {
+  font-size: 1.25rem;
+}
+
+.calendar-view-controls {
+  display: flex;
+  gap: 7px;
+}
+
+.calendar-view.active {
+  background: #673b7c;
+  border-color: #c49bdb;
+  color: #fff;
+}
+
+.calendar-filters {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 18px 0;
+  color: var(--muted);
+  font-size: .85rem;
+}
+
+.calendar-filters select {
+  max-width: 100%;
+  padding: 9px 12px;
+  color: var(--white);
+  background: #171a3c;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+}
+
+.calendar-layout {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 18px;
+}
+
+.calendar-sidebar {
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: rgba(7, 12, 34, .55);
+}
+
+.calendar-mini-heading {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 14px;
+}
+
+.calendar-mini-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+  font-size: .7rem;
+  text-align: center;
+}
+
+.calendar-mini-grid span {
+  padding: 7px 1px;
+  border-radius: 6px;
+  color: #d8cde8;
+}
+
+.calendar-mini-grid .selected {
+  background: #71458d;
+  color: white;
+}
+
+.calendar-legend {
+  display: grid;
+  gap: 10px;
+  margin-top: 22px;
+  font-size: .76rem;
+  color: var(--muted);
+}
+
+.legend-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 7px;
+}
+
+.lecture-dot {
+  background: #c78be7;
+}
+
+.practice-dot {
+  background: #66c9cf;
+}
+
+.assessment-dot {
+  background: #d9b36c;
+}
+
+.calendar-character-note {
+  margin-top: 24px;
+  padding: 13px;
+  border-radius: 12px;
+  background: #70427c26;
+  border: 1px solid #b98bc633;
+}
+
+.calendar-character-note strong {
+  color: #e4b9ee;
+  font-size: .8rem;
+}
+
+.calendar-character-note p {
+  margin: 7px 0 0;
+  font-size: .75rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.calendar-main {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: rgba(7, 12, 34, .5);
+}
+
+.calendar-week-heading {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  border-bottom: 1px solid var(--line);
+}
+
+.calendar-week-heading span {
+  padding: 13px 3px;
+  text-align: center;
+  font-size: .72rem;
+  color: #d7c4e6;
+}
+
+.calendar-month-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+
+.calendar-day {
+  min-height: 100px;
+  padding: 8px;
+  border-right: 1px solid #ffffff12;
+  border-bottom: 1px solid #ffffff12;
+  min-width: 0;
+}
+
+.calendar-day-number {
+  font-size: .76rem;
+  color: #d6c4e6;
+}
+
+.calendar-event {
+  display: block;
+  width: 100%;
+  margin-top: 7px;
+  padding: 6px;
+  border: 0;
+  border-left: 3px solid #c78be7;
+  border-radius: 5px;
+  background: #754b873b;
+  color: #f5e9ff;
+  font-size: .67rem;
+  text-align: left;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.calendar-event.practice {
+  border-left-color: #66c9cf;
+  background: #267c8433;
+}
+
+.calendar-event.assessment {
+  border-left-color: #d9b36c;
+  background: #80602d38;
+}
+
+.calendar-event:focus-visible,
+.calendar-month-controls button:focus-visible,
+.calendar-view:focus-visible {
+  outline: 2px solid #e9c879;
+  outline-offset: 3px;
+}
+
+.calendar-event-details {
+  margin-top: 18px;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: rgba(8, 13, 34, .65);
+}
+
+.calendar-event-details h4 {
+  font-family: 'Playfair Display', serif;
+  margin: 8px 0;
+  font-size: 1.15rem;
+}
+
+.calendar-week-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  min-width: 0;
+}
+
+.calendar-week-grid[hidden] {
+  display: none;
+}
+
+.calendar-month-grid[hidden] {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .learning-calendar {
+    padding: 14px;
+  }
+
+  .calendar-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .calendar-sidebar {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .calendar-week-heading span {
+    font-size: .62rem;
+  }
+
+  .calendar-day {
+    min-height: 75px;
+    padding: 4px;
+  }
+
+  .calendar-event {
+    font-size: .58rem;
+    padding: 4px;
+  }
+
+  .calendar-day-number {
+    font-size: .68rem;
+  }
+
+  .calendar-character-note {
+    margin-top: 15px;
+  }
+}
+
+@media (max-width: 420px) {
+  .calendar-topbar {
+    align-items: flex-start;
+  }
+
+  .calendar-brand-mark {
+    font-size: .8rem;
+  }
+
+  .calendar-toolbar {
+    align-items: flex-start;
+  }
+
+  .calendar-month-controls h4 {
+    font-size: .9rem;
+    min-width: 105px;
+  }
+
+  .calendar-view {
+    padding: 7px 9px;
+    font-size: .75rem;
+  }
+
+  .calendar-week-heading span {
+    font-size: .55rem;
+  }
+
+  .calendar-day {
+    min-height: 65px;
+  }
+}
