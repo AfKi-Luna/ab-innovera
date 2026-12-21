@@ -1095,3 +1095,14 @@ main,
     border-radius: 14px;
     margin-bottom: 14px;
 }
+/* Phoenix Arena — Align Realm Tags */
+#competitions .course-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+#competitions .course-card .course-tag {
+    margin-top: auto;
+    align-self: flex-start;
+}
