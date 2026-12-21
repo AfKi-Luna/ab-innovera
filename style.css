@@ -1086,3 +1086,12 @@ main,
   #my-learning .learning-card h3 { font-size: .92rem; }
   #my-learning .learning-card p { font-size: .72rem; }
 }
+/* Phoenix Arena Realm Images */
+.realm-image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+    border-radius: 14px;
+    margin-bottom: 14px;
+}
